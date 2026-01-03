@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/home_id"
+        android:title="Home" android:icon="@drawable/home" />
+    <item
+        android:id="@+id/user"
+        android:title="Users" android:icon="@drawable/people" />
+
+    <item
+        android:id="@+id/products"
+        android:title="Products" android:icon="@drawable/add"/>
+
+    <item
+        android:id="@+id/categories"
+        android:title="Categories" android:icon="@drawable/add"/>
+
+
+    <item
+        android:id="@+id/stock_entry"
+        android:title="S Entry" android:icon="@drawable/stats"/>
+    <item
+        android:id="@+id/stock_exit"
+        android:title="S Exit" android:icon="@drawable/stats"/>
+
+</menu>
